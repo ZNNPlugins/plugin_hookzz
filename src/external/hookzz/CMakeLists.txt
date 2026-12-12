@@ -1,11 +1,5 @@
 cmake_minimum_required(VERSION 3.22.1)
 
-if (NOT ANDROID_ABI STREQUAL "arm64-v8a"
-        AND NOT ANDROID_ABI STREQUAL "armeabi-v7a"
-        AND NOT ANDROID_ABI STREQUAL "x86_64")
-    return()
-endif ()
-
 set(HOOKZZ_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/src")
 
 if (ANDROID_ABI STREQUAL "arm64-v8a")
