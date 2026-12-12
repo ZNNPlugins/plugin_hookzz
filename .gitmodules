@@ -1,0 +1,3 @@
+[submodule "src/external/hookzz/src"]
+	path = src/external/hookzz/src
+	url = https://github.com/jmpews/HookZz.git
